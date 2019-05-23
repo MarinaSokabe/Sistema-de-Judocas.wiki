@@ -1,11 +1,11 @@
-# tabela de cenário
+# Tabela de Cenário
 | nº|Cenário        
 |:-:|:----------------------------:|
 | 01  | FP  |           
 | 02 | FP+FA1+FP |-|
 | 03 |FP+FA2+FP |-|
 
-# tabela de decição
+# Tabela de Decição
 
 |X| perguntas|01 | 02| 03    
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
