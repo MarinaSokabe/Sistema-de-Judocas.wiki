@@ -6,9 +6,9 @@
 
 # tabela de decisão
 
-|X| perguntas|01 | 02| 03    
-|:-:|:-----------:|:---------------:|:------------:|:------------:|
-| decisão | preencher dados| sim | sim |não| 
-| decisão | dados inválidos | X | sim |não|           
-| decisão  | dados obrigatórios|X|X | não |-|
-| ação  | confirma cadastro|sim|não|não |-|
+|X| perguntas|01 | 02  
+|:-:|:-----------:|:---------------:|:------------:|
+| decisão | Sistema fornece os dados| sim | não | 
+| decisão | Pesquisar aluno | sim | não |           
+| decisão  | encontrar aluno |X|não |
+| ação  | Aluno foi encontrado |sim|não|-|
