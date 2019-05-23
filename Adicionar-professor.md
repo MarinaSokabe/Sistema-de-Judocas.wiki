@@ -9,7 +9,6 @@
 
 |X| perguntas|01 | 02| 03 | 04 |  
 |:-:|:-----------:|:---------------:|:------------:|:------------:|:-----------:|
-
 | decisão |solicitar cadastro|sim|não|não|não|
 | decisão |professor não encontrado|X|sim|sim|sim|
 | decisão |dados inválidos|X|não|sim|não|
