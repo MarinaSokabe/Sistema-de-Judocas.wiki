@@ -5,9 +5,11 @@
 | 02 | FP+FA1+FP |-|
 | 03 |FP+FA2+FP |-|
 
+# tabela de decição
 
-|X| preenche dados|01 | 02| 03    
+|X| perguntas|01 | 02| 03    
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
-| decisão | dados inválidos | sim | sim |não|           
+| decisão | preencher dados| sim | sim |não| 
+| decisão | dados inválidos | X | sim |não|           
 | decisão  | dados obrigatórios|X|X | não |-|
 | ação  | confirma cadastro|sim|não|não |-|
