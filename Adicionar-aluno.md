@@ -9,5 +9,5 @@
 |X| preenche dados|01 | 02| 03    
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
 | decisão | dados inválidos | sim | sim |não|           
-| decisão  | dados obrigatórios|X|sim | não |-|
+| decisão  | dados obrigatórios|X|X | não |-|
 | ação  | confirma cadastro|sim|não|não |-|
