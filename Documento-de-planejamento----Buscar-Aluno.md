@@ -10,5 +10,6 @@
 |:-:|:-----------:|:---------------:|:------------:|
 | decisão | Sistema fornece os dados| sim | não | 
 | decisão | Pesquisar aluno | sim | não |           
-| decisão  | encontrar aluno |X|não |
-| ação  | Aluno foi encontrado |sim|não|-|
+| decisão  | Encontrar aluno |X|não |
+| ação  | Retorna lista de alunos |sim|não|-|
+| ação  | informa que nenhum aluno foi encontrado |X|sim|-|
