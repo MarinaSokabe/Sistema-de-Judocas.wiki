@@ -3,8 +3,7 @@
 |:-:|:----------------------------:|
 | 01  | FP  |           
 | 02 | FP+FA1+FP |
-| 03 |FP+FA2+FP |
-| 04 |FP+FA2+FA3+FP |
+| 03 |FP+FA2+FA1+FP |
 
 # Tabela de decisão
 
