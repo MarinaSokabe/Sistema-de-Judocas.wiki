@@ -9,5 +9,5 @@
 
 |X| perguntas|01 | 02|   
 |:-:|:-----------:|:---------------:|:------------:|
-| decisão  |Secretaria busca entidade |sim|sim|
-| decisão  |Seleciona opção busca |||
+| decisão  |Secretaria busca entidade |sim|não|
+| ação |O sistema não encontrou nenhuma entidade com os dados informados|X|sim|
