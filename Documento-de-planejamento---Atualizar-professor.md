@@ -14,7 +14,7 @@
 |decisão |Secretario não sabe o nºde registro|X |sim |não|não|
 | decisão | Dados inválidos foram fornecidos |X|X|sim|não|
 | decisão | Dados obrigatórios não foram fornecidos |X|X|X|sim|
-|ação | O sistema exibe os dados atualizados |sim |não|não|-|
+|ação | O sistema exibe os dados atualizados |sim |não|não|não|
 |ação | sistema mostra tela de busca |X |sim|não|não|-|
 
 
