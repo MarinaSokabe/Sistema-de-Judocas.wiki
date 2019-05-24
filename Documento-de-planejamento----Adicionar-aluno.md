@@ -1,15 +1,15 @@
-# Tabela de Cenário
+# Tabela de cenário
 | nº|Cenário        
 |:-:|:----------------------------:|
 | 01  | FP  |           
-| 02 | FP+FA1+FP |-|
-| 03 |FP+FA2+FP |-|
+| 02 | FP+FA1+FP |
+| 03 | FP+FA2+FP |
 
-# Tabela de Decisão 
+# Tabela de decisão
 
-|X| perguntas|01 | 02| 03 |
+|X| perguntas|01 | 02| 03|  
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
-| decisão | confirma cadastro |sim |não |não |
-| ação | preencher dados| sim | sim |não|-|
-| ação | dados inválidos | X | sim |não |         
-| ação  | dados obrigatórios|X|X | não |-|
+| decisão |dados inválidos |sim|sim|não|
+|decisão |dados obrigatórios |X|X|sim|
+| decisão |confirma cadastro |sim|não|não|
+|ação | confirma cadastro |sim |não|não|-|
