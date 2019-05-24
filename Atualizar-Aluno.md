@@ -8,11 +8,11 @@
 
 # Tabela de decisão
 
-|X| perguntas|01 | 02| 03 |04    
-|:-:|:-----------:|:---------------:|:------------:|:------------:|:------------:|
 
-| decisão | fornece registro|sim|não|sim|não |
-| ação  | Dados atualizados | sim | não |sim|não|-|
-| ação  | Sabe nº de registro | X | sim |sim|não |-|
-| ação  |  dados inválidos foram fornecidos|X|X | sim |não|-|
-| ação  | dados obrigatórios não foram fornecidos|X|X |X|sim |-| 
+|X| perguntas|01 | 02| 03 | 04 |  
+|:-:|:-----------:|:---------------:|:------------:|:------------:|:-----------:|
+| decisão |fornece registro|sim|não|sim|não|
+|ação |Dados atualizados   |sim|não|sim|não|
+| ação  |Sabe nº de registro |X|sim|sim|não|
+|ação | dados inválidos foram fornecidos| X | X|sim|não|-|
+|ação | dados obrigatórios não foram fornecidos| X | X|X|sim|-|
