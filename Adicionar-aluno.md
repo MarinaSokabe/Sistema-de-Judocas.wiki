@@ -7,7 +7,7 @@
 
 # Tabela de Decisão 
 
-|X| perguntas|01 | 02| 03    
+|X| perguntas|01 | 02| 03|  
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
 
 | decisão | confirma cadastro|sim|não|não |
