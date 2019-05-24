@@ -7,7 +7,7 @@
 
 # Tabela de decisão
 
-|X| perguntas|01 | 02|    
+|X| perguntas|01 | 02| 03|  
 |:-:|:-----------:|:---------------:|:------------:|:------------:|
 | decisão |dados inválidos |sim|sim|não|
 |decisão |dados obrigatórios |X|X|sim|
